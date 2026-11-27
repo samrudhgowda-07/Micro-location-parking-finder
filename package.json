@@ -1,0 +1,14 @@
+{
+  "name": "micro-location-parking-backend",
+  "version": "1.0.0",
+  "description": "Backend API & IoT Micro-Location Engine for Micro Location Parking Finder (DSATM)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
